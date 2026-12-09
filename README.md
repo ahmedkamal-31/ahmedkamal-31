@@ -226,30 +226,28 @@ My main focus is backend and full-stack development with **C#, ASP.NET Core, Ent
 
 <tr>
 <td width="50%" valign="top">
-
-<a href="https://github.com/ahmedkamal-31/Sanna-project">
-<img width="2752" height="1536" alt="Gemini_Generated_Image_4hn25k4hn25k4hn2" src="https://github.com/user-attachments/assets/89b992c2-e49f-48b2-bb0b-47c7c8a19d82" />
-
-  
+<a href="http://sanaaa.runasp.net/">
+<img src="assets/projects/sanaa-v2.png" alt="Sanaa screenshot" width="100%" />
 </a>
-
-
-
 
 <h3>🔧 Sanaa</h3>
 
-<p>A platform connecting customers with service providers, built with a structured MVC architecture and real-time communication.</p>
+<p>An Arabic-first (RTL) marketplace that connects customers with local craftsmen: search, booking, real-time chat, reviews, and an admin dashboard.</p>
 
 <ul>
-<li>📡 Real-time communication with SignalR hubs</li>
-<li>🧩 Custom middleware for request processing</li>
-<li>🗄️ EF Core Code First with SQL Server</li>
+<li>🔎 Craftsman search and filtering with a full booking flow</li>
+<li>💬 Real-time chat over SignalR</li>
+<li>⭐ Ratings, reviews, and appointment reminders</li>
+<li>🔐 JWT auth with customer, craftsman, and admin roles</li>
 </ul>
 
-<p><b>Tech:</b> C# · ASP.NET Core MVC · EF Core · SignalR</p>
+<p><b>Tech:</b> React · TypeScript · ASP.NET Core Web API · EF Core · SQL Server · SignalR</p>
 
-<a href="https://github.com/ahmedkamal-31/Sanna-project">
+<a href="https://github.com/ahmedkamal-31/sanaa-v2">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Sanaa Repository" />
+</a>
+<a href="http://sanaaa.runasp.net/">
+<img src="https://img.shields.io/badge/Live%20Demo-512BD4?style=for-the-badge" alt="Sanaa Live Demo" />
 </a>
 
 </td>
@@ -362,3 +360,4 @@ I'm looking for a **Junior .NET Developer** role where I can contribute to real-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0A66C2&height=110&section=footer" alt="Footer" width="100%" />
 
 </div>
+
